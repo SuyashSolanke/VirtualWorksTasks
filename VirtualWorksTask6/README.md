@@ -144,7 +144,7 @@ YearQuarterSort = YEAR('date'[Date]) * 10 + QUARTER('date'[Date])
 ## Repository Structure
 
 ```
-phonepe-pulse-powerbi-dashboard/
+VirtualWorksTask6/
 ├── README.md
 ├── dashboard/
 │   └── PhonePe_Pulse_Dashboard.pbix
